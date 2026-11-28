@@ -1,0 +1,14 @@
+{
+  "title": "Superconducting Quantum Reservoir Computing: simulation and readout code",
+  "description": "Code accompanying the article 'Superconducting Quantum Reservoir Computing for Statistical and Econometric Classification' (arXiv:2602.15474).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Prieto-Garcia, J. J.", "affiliation": "University of Salamanca, IUFFyM"},
+    {"name": "del Pozo-Martin, A. G.", "affiliation": "University of Salamanca, IUFFyM"},
+    {"name": "Pino, M.", "affiliation": "University of Salamanca, IUFFyM"}
+  ],
+  "related_identifiers": [
+    {"identifier": "arXiv:2602.15474", "relation": "isSupplementTo", "scheme": "arxiv"}
+  ]
+}
